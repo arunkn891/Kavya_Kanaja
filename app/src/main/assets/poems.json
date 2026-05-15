@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "title": "Huchu Kodi",
+    "poet": "D.R. Bendre",
+    "poetBio": "Dattatreya Ramachandra Bendre (1896–1981), popularly known as Da. Ra. Bendre, is generally considered the greatest Kannada lyric poet of the 20th century.",
+    "content": "Huchu kodi manasu\nNinnaya marege\nHuchu kodi manasu\nNinnaya marege",
+    "bhavartha": "This poem describes the innocent and sometimes crazy nature of the human mind seeking shelter in the divine.",
+    "meanings": {
+      "Huchu": "Crazy/Innocent",
+      "Kodi": "Young/Tender",
+      "Manasu": "Mind"
+    },
+    "audioFileName": "huchu_kodi"
+  },
+  {
+    "id": 2,
+    "title": "Mankuthimmana Kagga",
+    "poet": "D.V. Gundappa",
+    "poetBio": "Devanahalli Venkataramanayya Gundappa (1887–1975), popularly known as DVG, was a prominent Kannada philosopher and writer.",
+    "content": "Baduku jataka bandi, vidhi adara saheba,\nKudure neenu, avanu pelidante sagu,\nMaduveyo munjiyo munde ninnane hidi,\nKudure guri seruvudu mankuthimma.",
+    "bhavartha": "Life is like a horse carriage, where fate is the driver and you are the horse. Move as directed by the driver.",
+    "meanings": {
+      "Jataka bandi": "Horse carriage",
+      "Vidhi": "Fate",
+      "Saheba": "Master/Owner"
+    },
+    "audioFileName": "mankuthimmana_kagga"
+  },
+  {
+    "id": 3,
+    "title": "Baaro Sadhanakerige",
+    "poet": "D.R. Bendre",
+    "poetBio": "Dattatreya Ramachandra Bendre was a legendary Kannada poet who received the Jnanpith Award for his poetry collection 'Nakutanti'.",
+    "content": "Baaro Sadhanakerige\nElelo illi yaarilla\nBaaro Sadhanakerige\nElelo illi yaarilla",
+    "bhavartha": "A nostalgic invitation to visit Sadhanakeri, a place of peace and memories in Dharwad that inspired much of the poet's work.",
+    "meanings": {
+      "Baaro": "Come",
+      "Sadhanakeri": "Name of a place in Dharwad",
+      "Yaarilla": "Nobody is there"
+    },
+    "audioFileName": "baaro_sadhanakerige"
+  },
+  {
+    "id": 4,
+    "title": "O Nanna Chetana",
+    "poet": "Kuvempu",
+    "poetBio": "Kuppali Venkatappa Puttappa (1904–1994), pen name Kuvempu, was the first Kannada writer to receive the Jnanpith Award. He is the Rashtrakavi of Karnataka.",
+    "content": "O nanna chetana, Agu nee aniketana\nRoopa roopagalanu daati, Naama naamagalanu meeti\nO nanna chetana, Agu nee aniketana",
+    "bhavartha": "The poet urges his soul to become universal and free from the bondages of specific names, forms, and ideologies.",
+    "meanings": {
+      "Chetana": "Soul/Consciousness",
+      "Aniketana": "Unbound/Without a permanent home",
+      "Meeti": "Touch/Strum"
+    },
+    "audioFileName": "o_nanna_chetana"
+  },
+  {
+    "id": 5,
+    "title": "Deepavu Ninnade",
+    "poet": "K.S. Narasimhaswamy",
+    "poetBio": "K. S. Narasimhaswamy (1915–1998) was a prominent Kannada poet, famous for his romantic and spiritual poetry like 'Mysore Mallige'.",
+    "content": "Deepavu ninnade, gaaliyu ninnade\nAratigaagi kaadu nintu, deepa hacchi ninte naanu\nDeepavu ninnade, gaaliyu ninnade",
+    "bhavartha": "A spiritual poem expressing complete surrender, stating that both the light (life) and the wind (challenges) belong to the divine.",
+    "meanings": {
+      "Deepa": "Lamp",
+      "Gaali": "Wind",
+      "Arati": "Worship ceremony"
+    },
+    "audioFileName": "deepavu_ninnade"
+  },
+  {
+    "id": 6,
+    "title": "Jogada Siri Belakinalli",
+    "poet": "K.S. Nissar Ahmed",
+    "poetBio": "K.S. Nissar Ahmed (1936–2020) was a renowned Kannada poet and writer, famous for 'Nityotsava'.",
+    "content": "Jogada siri belakinalli, tundura tunga teneyali\nNitya haridvarna vanada, siriye nanna kannada\nNityotsava, nityotsava taye taye nityotsava",
+    "bhavartha": "A celebratory poem describing the natural beauty and grandeur of Karnataka, treating the land as a mother who is celebrated every day.",
+    "meanings": {
+      "Jogada": "From Jog Falls",
+      "Nitya": "Daily/Always",
+      "Haridvarna": "Green colored"
+    },
+    "audioFileName": "jogada_siri"
+  },
+  {
+    "id": 7,
+    "title": "Hacchevu Kannadada Deepa",
+    "poet": "D.S. Karki",
+    "poetBio": "Dundappa Sidappa Karki (1907–1984) was a popular Kannada poet and educator.",
+    "content": "Hacchevu kannadada deepa, karunada kanterisi\nNamma ee nela, namma ee jala, namma ee nudi\nHacchevu kannadada deepa",
+    "bhavartha": "A patriotic poem about lighting the lamp of Kannada language and culture in every corner and being proud of the land and water of Karnataka.",
+    "meanings": {
+      "Hacchevu": "We shall light",
+      "Deepa": "Lamp",
+      "Nudi": "Language/Speech"
+    },
+    "audioFileName": "hacchevu_deepa"
+  },
+  {
+    "id": 8,
+    "title": "Negila Yogi",
+    "poet": "Kuvempu",
+    "poetBio": "Rashtrakavi Kuvempu is revered for his poetry that often celebrates nature and the simple life of rural Karnataka.",
+    "content": "Negila hidida yogi node, halliya bhagyada vidhatane\nPhala phala hodeva negila konege, dhareye kerali biriyutide\nNegila hidida yogi node",
+    "bhavartha": "This poem honors the farmer as a 'Yogi' (sage) of the plough, who works the land to provide for everyone, making him the true architect of the village's fortune.",
+    "meanings": {
+      "Negila": "Plough",
+      "Yogi": "Sage/Spiritual practitioner",
+      "Vidhatane": "Creator/Architect"
+    },
+    "audioFileName": "negila_yogi"
+  },
+  {
+    "id": 9,
+    "title": "Elladaru Iru Enthadaru Iru",
+    "poet": "Kuvempu",
+    "poetBio": "Kuvempu's works are central to Kannada identity, often emphasizing the love for the motherland.",
+    "content": "Elladaru iru, enthadaru iru, endendigu nee kannadavaagiru\nKannadave sathya, kannadave nithya\nElladaru iru, enthadaru iru",
+    "bhavartha": "A famous exhortation to all Kannadigas: wherever you are or however you are, always remain a Kannadiga at heart.",
+    "meanings": {
+      "Elladaru": "Wherever",
+      "Enthadaru": "In whatever state",
+      "Sathya": "Truth"
+    },
+    "audioFileName": "elladaru_iru"
+  },
+  {
+    "id": 10,
+    "title": "Udayavagali Namma Cheluva",
+    "poet": "Huilgol Narayana Rao",
+    "poetBio": "Huilgol Narayana Rao (1884–1971) was a playwright and poet, famous for writing the anthem for the unification of Karnataka.",
+    "content": "Udayavagali namma cheluva kannada nadu\nBaduku munde bari tundu, cheluva kannada nadu\nUdayavagali namma cheluva kannada nadu",
+    "bhavartha": "A historic poem calling for the rise and unification of the beautiful land of Karnataka.",
+    "meanings": {
+      "Udayavagali": "Let it rise/dawn",
+      "Cheluva": "Beautiful",
+      "Nadu": "Land/Country"
+    },
+    "audioFileName": "udayavagali"
+  },
+  {
+    "id": 11,
+    "title": "Moodala Maneya",
+    "poet": "D.R. Bendre",
+    "poetBio": "Da. Ra. Bendre is known for his metaphysical and lyrical brilliance in Kannada poetry.",
+    "content": "Moodala maneya muthina neerina, erakava hoyda\nNannaya manada nirmala bhavake, belakina haravi banda\nMoodala maneya muthina neerina",
+    "bhavartha": "A beautiful description of sunrise, comparing the early morning light to molten pearl water entering the poet's mind.",
+    "meanings": {
+      "Moodala": "Eastern",
+      "Maneya": "House's",
+      "Muthina": "Pearls'"
+    },
+    "audioFileName": "moodala_maneya"
+  },
+  {
+    "id": 12,
+    "title": "Yava Mohana Murali Kareyitu",
+    "poet": "Gopalakrishna Adiga",
+    "poetBio": "M. Gopalakrishna Adiga (1918–1992) was a major figure in modern Kannada poetry, leading the 'Navya' (Modernist) movement.",
+    "content": "Yava mohana murali kareyitu, doora teerake ninnanu\nYava brindavanavu seleyitu, nanna chetana tinnanu\nYava mohana murali kareyitu",
+    "bhavartha": "A deeply philosophical poem wondering what mysterious divine flute or calling is pulling the soul towards a distant shore or a spiritual 'Brindavana'.",
+    "meanings": {
+      "Murali": "Flute",
+      "Teerake": "To the shore",
+      "Seleyitu": "Pulled/Attracted"
+    },
+    "audioFileName": "yava_mohana"
+  },
+  {
+    "id": 13,
+    "title": "Kurudu Kanchana",
+    "poet": "D.R. Bendre",
+    "poetBio": "Bendre's poetry often touched upon social issues and the human condition with sharp metaphors.",
+    "content": "Kurudu kanchana kuniyutaliide, kalige gaggara kattutaliide\nNoduva kannige kanchu kanchu, keluva kivige kanchu kanchu\nKurudu kanchana kuniyutaliide",
+    "bhavartha": "A satirical take on the power of money (Kanchana), describing it as blind (Kurudu) yet dancing and making everyone follow its tune.",
+    "meanings": {
+      "Kurudu": "Blind",
+      "Kanchana": "Gold/Money",
+      "Kuniyutaliide": "Is dancing"
+    },
+    "audioFileName": "kurudu_kanchana"
+  },
+  {
+    "id": 14,
+    "title": "Yede Tumbi Haadidenu",
+    "poet": "G.S. Shivarudrappa",
+    "poetBio": "G.S. Shivarudrappa (1926–2013) was a prominent Kannada poet and critic, honored as the Rashtrakavi.",
+    "content": "Yede tumbi haadidenu andu naanu, manasu kerali bandu ninte nee\nHaadu mugiyuva tanaka kaadu ninte, mouna taali ninte nee\nYede tumbi haadidenu",
+    "bhavartha": "A poem about the purity of artistic expression, where the poet sings from the fullness of his heart and the listener stands in silent appreciation.",
+    "meanings": {
+      "Yede": "Chest/Heart",
+      "Tumbi": "Filled",
+      "Mouna": "Silence"
+    },
+    "audioFileName": "yede_tumbi"
+  },
+  {
+    "id": 15,
+    "title": "Ananda Sagaram",
+    "poet": "D.V. Gundappa",
+    "poetBio": "DVG's 'Mankuthimmana Kagga' and other works provide profound wisdom on life and spirituality.",
+    "content": "Ananda sagaram, e baduku namma,\nSanthosha tharuvudu, bandhu balaga,\nNamage olleya margava torisuvudu,\nDevara krupeye namma rakshane.",
+    "bhavartha": "Life is like an ocean of joy when shared with loved ones. Seeking the right path and divine grace is our ultimate protection.",
+    "meanings": {
+      "Ananda": "Joy/Bliss",
+      "Sagaram": "Ocean",
+      "Rakshane": "Protection"
+    },
+    "audioFileName": "ananda_sagaram"
+  }
+]
